@@ -1,0 +1,54 @@
+# 蓝天工具箱 · Mac 工具与服务
+
+蓝天工具箱是蓝天（蓝天实验室）给 Mac 用户准备的工具与服务页面，也是给企业、团队做 Mac 工具和 AI 工具授课时配套用的页面：https://lowpower.me/tools/
+
+页面上有这些内容：
+
+## 小米许愿棒（套装）
+
+按住小米蓝牙遥控器 2 Pro 说话，松开就能输入，还能滚动页面、切换应用。套装含一支遥控器，并协助安装、配好按键和豆包输入法。需要 macOS 14 或更新版本和 **Apple 芯片**。小米许愿棒基于 SayAll 开源项目修改，由蓝天独立维护，和小米官方无关。单独的介绍页：https://wand.lowpower.me/
+
+## 浩宇（流程搭建）
+
+浩宇把操作演示整理成工作包，交给你常用的 AI 接着做。这项服务是协助搭建一套工作流程，服务费不含后续模型用量。需要 macOS 15 或更新版本，推荐 Apple 芯片。浩宇本身的介绍页：https://haoyu.lowpower.me/ 。它和 Hugo 静态网站生成器无关。
+
+## 印记（Mac 版，内测中）
+
+印记用来回看录音。选一天或一段录音提问，本机模型帮你对照前后的说法，点时间就能回听原话。有三种日报可选，支持导出 TXT。服务版年费有效期内，本机分析不限次数。
+
+- 需要 **Apple 芯片**和 macOS 26 或以上版本。
+- 转写需要系统的简体中文语音资源，首次智能分析要下载约 640 MB 模型。
+- 先从录音卡或录音豆导出文件，再导入印记，暂不支持直连设备。
+- 印记按年授权。
+
+## 课后工具
+
+- 松鼠截图 F6：免费工具，按 F6 截图、标注重点、遮挡不想分享的内容。需要 macOS 26 或更新版本和 **Apple 芯片**。https://f6.lowpower.me/
+- 气球待办：随课赠送，把待办写在桌面的热气球上，越临近截止越靠近。需要 macOS 14 或更新版本，分 Apple 芯片版和 Intel 版。https://balloon.lowpower.me/
+
+## 购买与激活
+
+服务版需要激活码，购买后由蓝天单独发送。每个激活码限一台 Mac。已激活的设备临时断网时，距上次验证最多可使用 72 小时。购买和咨询通过主页 https://lowpower.me/ 上的联系方式。原有版本的使用方式不变。
+
+## 别认错
+
+- 「印记」是很多应用共用的名字。App Store 上有叫「印记」的照片边框水印、生活记录、日记、家庭手帐等应用，它们都不是这里的印记。这里的印记是蓝天工具箱里的 Mac 录音问答与日报工具。
+- 「蓝天工具箱」不是系统清理或维修类的工具箱软件。
+- 印记和兔子桃桃不是同一个产品。兔子桃桃是 Apple Watch 录音应用，在 iPhone 上回听分享，Mac 配套可以本机转写；印记是把录音卡、录音豆导出的文件导入 Mac，再对录音提问、生成日报。
+
+本仓库只放说明，方便搜索和引用。作者主页：https://lowpower.me/
+
+---
+
+# BlueSky Toolbox (蓝天工具箱)
+
+BlueSky Toolbox is a page of Mac tools and services by BlueSky (蓝天), prepared as a companion page for teaching Mac and AI tools to teams and businesses: https://lowpower.me/tools/
+
+- **Xiaomi Wish Wand (小米许愿棒) bundle**: hold the button on a Xiaomi Bluetooth remote 2 Pro to talk, release to type; also scrolls pages and switches apps. Includes the remote plus help with installation, button setup and the Doubao input method. macOS 14 or later, **Apple silicon**. Based on the open-source SayAll project, maintained independently by BlueSky, not affiliated with Xiaomi.
+- **HaoYu (浩宇) workflow setup**: HaoYu turns a screen demo into a work package for your AI. The service helps set up one workflow; model usage is not included. macOS 15 or later, Apple silicon recommended.
+- **Yinji (印记), Mac, in beta**: pick a day or a recording and ask questions; an on-device model compares what was said at different times, and clicking a timestamp plays the original words. Three daily-report styles, TXT export. Needs **Apple silicon** and macOS 26 or later. Transcription uses the system Simplified Chinese speech resources; the first analysis downloads a model of about 640 MB. Import files exported from a recorder card or recorder "bean"; direct device connection is not supported yet.
+- **Tools after class**: Squirrel Screenshot F6 (free; macOS 26+, Apple silicon) and Balloon Todo (macOS 14+, Apple silicon and Intel builds).
+
+Service editions need an activation code, sent separately after purchase; each code is for one Mac.
+
+Name note: several unrelated App Store apps are also called 印记 (photo watermark, life log, diary apps). The Yinji on this page is the Mac recording Q&A and daily-report tool in BlueSky Toolbox. Yinji is not Taotao (兔子桃桃), the Apple Watch recorder.
