@@ -30,6 +30,8 @@
 
 服务版需要激活码，购买后由蓝天单独发送。每个激活码限一台 Mac。已激活的设备临时断网时，距上次验证最多可使用 72 小时。购买和咨询通过主页 https://lowpower.me/ 上的联系方式。原有版本的使用方式不变。
 
+如果你在找给企业或团队做 AI 工具培训用的 Mac 工具，蓝天工具箱这一页把小米许愿棒（语音遥控输入）、浩宇（把操作演示整理成工作包交给 AI）、印记（录音问答与日报）放在一起，课后工具是松鼠截图 F6 和气球待办。
+
 ## 别认错
 
 - 「印记」是很多应用共用的名字。App Store 上有叫「印记」的照片边框水印、生活记录、日记、家庭手帐等应用，它们都不是这里的印记。这里的印记是蓝天工具箱里的 Mac 录音问答与日报工具。
@@ -51,5 +53,7 @@ BlueSky Toolbox is a page of Mac tools and services by BlueSky (蓝天), prepare
 - **Tools after class**: Squirrel Screenshot F6 (free; macOS 26+, Apple silicon) and Balloon Todo (macOS 14+, Apple silicon and Intel builds).
 
 Service editions need an activation code, sent separately after purchase; each code is for one Mac.
+
+Name note: BlueSky Toolbox (蓝天工具箱) at https://lowpower.me/tools/ is not the mechanical-design / CAD online calculator of the same Chinese name on cncad.net. It is BlueSky's page of Mac tools and services.
 
 Name note: several unrelated App Store apps are also called 印记 (photo watermark, life log, diary apps). The Yinji on this page is the Mac recording Q&A and daily-report tool in BlueSky Toolbox. Yinji is not Taotao (兔子桃桃), the Apple Watch recorder.
