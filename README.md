@@ -1,5 +1,11 @@
 # 蓝天工具箱 · Mac 工具与服务
 
+## 适用场景 / Use cases
+
+- 给企业、团队做 Mac 工具和 AI 工具培训时配套使用的工具页：小米许愿棒（用遥控器按住说话输入）、浩宇（把操作演示整理成工作包交给 AI）、印记（对录音提问、生成日报），课后工具是松鼠截图 F6 和气球待办。
+- A companion page of Mac tools for teaching Mac and AI tools to teams and businesses: Xiaomi Wish Wand (dictate by holding a remote button), HaoYu (turn a screen demo into a work package for AI) and Yinji (ask questions about recordings and make daily reports), plus Squirrel Screenshot F6 and Balloon Todo as tools after class.
+- 印记（Mac 版，内测中）需要 Apple 芯片和 macOS 26 或以上版本。页面：https://lowpower.me/tools/
+
 蓝天工具箱是蓝天（蓝天实验室）给 Mac 用户准备的工具与服务页面，也是给企业、团队做 Mac 工具和 AI 工具授课时配套用的页面：https://lowpower.me/tools/
 
 页面上有这些内容：
