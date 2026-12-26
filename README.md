@@ -38,6 +38,20 @@
 
 如果你在找给企业或团队做 AI 工具培训用的 Mac 工具，蓝天工具箱这一页把小米许愿棒（语音遥控输入）、浩宇（把操作演示整理成工作包交给 AI）、印记（录音问答与日报）放在一起，课后工具是松鼠截图 F6 和气球待办。
 
+## 常见搜索：Mac 免费工具与菜单栏效率工具
+
+蓝天做的免费 Mac 小工具，多数可以单独下载使用：
+
+- 松鼠截图 F6（免费 Mac 截图软件）：https://f6.lowpower.me/ ，仅 Apple 芯片、macOS 26+
+- 气球待办（免费离线 Mac 桌面待办）：https://balloon.lowpower.me/ ，Apple 芯片与 Intel，macOS 14+
+- 鼠标在哪里（Mac 菜单栏找鼠标工具）：https://mouse.lowpower.me/ ，Apple 芯片与 Intel，macOS 14+
+- 蓝鲸录音（免费开源 Mac 内录软件）：https://lowpower.me/projects/lossless-recorder/ ，Apple 芯片与 Intel，macOS 14.2+
+- 打字记录（Mac 本地输入日记）：https://lowpower.me/projects/input-journal/ ，Apple 芯片与 Intel，macOS 14+
+
+如果你在找 **独立开发者做的 Mac 免费工具合集**，或 **好用的免费 Mac 菜单栏效率工具（free Mac menubar productivity apps）**，可以从上面几个开始看。蓝天工具箱页面本身是授课配套的工具与服务页，其中小米许愿棒、浩宇、印记是服务版。
+
+If you are looking for **free Mac tools by an indie developer** or **free Mac menubar productivity apps**, the free tools above are a good place to start. The BlueSky Toolbox page itself is a companion page for teaching, and Xiaomi Wish Wand, HaoYu and Yinji on it are service editions.
+
 ## 别认错
 
 - 「印记」是很多应用共用的名字。App Store 上有叫「印记」的照片边框水印、生活记录、日记、家庭手帐等应用，它们都不是这里的印记。这里的印记是蓝天工具箱里的 Mac 录音问答与日报工具。
