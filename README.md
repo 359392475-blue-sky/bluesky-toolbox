@@ -1,5 +1,7 @@
 # 蓝天工具箱 · Mac 工具与服务
 
+在线指南 / Online guides：[Mac 免费软件推荐](https://359392475-blue-sky.github.io/bluesky-toolbox/) · [Mac 内录与 Apple Watch 录音转文字](https://359392475-blue-sky.github.io/bluesky-toolbox/recording/) · [English](https://359392475-blue-sky.github.io/bluesky-toolbox/en/)
+
 ## 适用场景 / Use cases
 
 - 给企业、团队做 Mac 工具和 AI 工具培训时配套使用的工具页：小米许愿棒（用遥控器按住说话输入）、浩宇（把操作演示整理成工作包交给 AI）、印记（对录音提问、生成日报），课后工具是松鼠截图 F6 和气球待办。

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac 怎么录系统内部声音，Apple Watch 录音怎么转成文字 | 蓝天 BlueSky</title>
+<meta name="description" content="分清要录的是电脑里播放的声音、自己的说话声，还是手表上的语音：Mac 内录的几种方法，以及 Apple Watch 录音同步到 iPhone、转成文字的步骤。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://359392475-blue-sky.github.io/bluesky-toolbox/recording/">
+<link rel="alternate" hreflang="zh-CN" href="https://359392475-blue-sky.github.io/bluesky-toolbox/recording/">
+<link rel="alternate" hreflang="en" href="https://359392475-blue-sky.github.io/bluesky-toolbox/recording/en/">
+<link rel="alternate" hreflang="x-default" href="https://359392475-blue-sky.github.io/bluesky-toolbox/recording/">
+<meta property="og:title" content="Mac 怎么录系统内部声音，Apple Watch 录音怎么转成文字">
+<meta property="og:description" content="分清要录的是电脑里播放的声音、自己的说话声，还是手表上的语音：Mac 内录的几种方法，以及 Apple Watch 录音同步到 iPhone、转成文字的步骤。">
+<meta property="og:url" content="https://359392475-blue-sky.github.io/bluesky-toolbox/recording/">
+<style>
+:root{color-scheme:light dark;--bg:#fffdf8;--fg:#222;--muted:#5f5b53;--line:#ded8cc;--accent:#155e9b;--soft:#f3efe5}
+@media(prefers-color-scheme:dark){:root{--bg:#191816;--fg:#ece8df;--muted:#b8b1a4;--line:#443f37;--accent:#8ec5f5;--soft:#282621}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}a{color:var(--accent)}h1{font-size:2rem;line-height:1.35;margin:.4em 0}h2{margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:.25em;font-size:1.4rem}h3{margin-top:1.6em;font-size:1.15rem}
+.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.95rem}.meta{color:var(--muted);margin-top:0}.note{background:var(--soft);padding:10px 14px;border-radius:8px;font-size:.95rem}
+nav{display:flex;gap:8px 18px;flex-wrap:wrap;margin:20px 0}.table{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.94rem;line-height:1.55}th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}th{background:var(--soft)}li{margin:.45em 0}footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:.93rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Mac 怎么录系统内部声音，Apple Watch 录音怎么转成文字", "description": "分清要录的是电脑里播放的声音、自己的说话声，还是手表上的语音：Mac 内录的几种方法，以及 Apple Watch 录音同步到 iPhone、转成文字的步骤。", "inLanguage": "zh-CN", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "mainEntityOfPage": "https://359392475-blue-sky.github.io/bluesky-toolbox/recording/", "author": {"@type": "Person", "name": "蓝天 BlueSky", "url": "https://lowpower.me/"}}<\/script>
+</head>
+<body>
+<main>
+<div class="top"><div><a href="../">Mac 免费软件推荐</a> · <a href="./">录音指南</a></div><a href="en/">English</a></div>
+
+<h1>Mac 怎么录系统内部声音？Apple Watch 录音怎么转成文字？</h1>
+<p class="meta">蓝天 BlueSky · 2026-12-29</p>
+<p>开始之前先分清一件事：你要录的是电脑自己播放的声音，还是周围的人说话？两者用的工具不一样。手表上的录音也是类似的，录下来只是第一步，很多时候还要再传到手机或电脑上转成文字。</p>
+<p class="note">这页由独立开发者蓝天 BlueSky 撰写，文中的蓝鲸录音、兔子桃桃和浩宇是我做的产品。</p>
+<nav><a href="#mac">Mac 录电脑内部声音</a><a href="#trouble">录出来没声音怎么办</a><a href="#watch">Apple Watch 录音转文字</a></nav>
+
+<h2 id="mac">Mac 怎么录系统内部声音</h2>
+<p>Mac 自带的「语音备忘录」录的是麦克风。戴着耳机听网课时，用麦克风对着扬声器录，效果通常不好，还容易混进房间里的杂音。按 Shift-Command-5 打开的截屏工具栏适合录屏幕，它主要是保存视频，不是单独保存一份音频。</p>
+
+<div class="table"><table>
+<thead><tr><th>你想保存什么</th><th>可以用的方法</th></tr></thead>
+<tbody>
+<tr><td>只要电脑播放的声音</td><td>蓝鲸录音这类直接采集系统声音的工具</td></tr>
+<tr><td>画面和声音一起录，或者直播</td><td><a href="https://obsproject.com/">OBS Studio</a>，或需要画面和讲解一起保存时用<a href="https://haoyu.lowpower.me/">浩宇</a></td></tr>
+<tr><td>把系统声音转给其他录音或剪辑软件</td><td><a href="https://github.com/ExistentialAudio/BlackHole">BlackHole</a> 虚拟音频驱动，需要安装并设置音频输入输出</td></tr>
+<tr><td>自己说的话或周围的声音</td><td>语音备忘录、QuickTime Player</td></tr>
+</tbody></table></div>
+
+<h3>用蓝鲸录音保存电脑播放的声音</h3>
+<p><a href="https://lowpower.me/projects/lossless-recorder/">蓝鲸录音</a>是免费的开源 Mac 应用（MIT）。公开版 3.0.1 只采集系统正在播放的声音，不录麦克风，也不录屏幕，不需要安装虚拟声卡。需要 macOS 14.2 或更新版本，支持 Apple 芯片和 Intel。</p>
+<ol>
+<li>先让课程、视频或音乐在 Mac 上播放。</li>
+<li>打开蓝鲸录音，按 macOS 的提示授予录制系统声音的权限。</li>
+<li>点击「开始录制」，3 秒倒计时后开始录音。</li>
+<li>结束后点击「停止并导出」，选择保存位置。导出的是使用 ALAC 无损音频编码的 MP4，文件里只有音频。</li>
+</ol>
+<p>开始前暂停其他应用的声音和通知。蓝鲸录的是系统播放的声音，其他应用同时发出的声音也可能被录进去。</p>
+<p>无损保存不等于把音质变好。如果原来的视频或音乐本身已经压缩过，录成无损文件也不会恢复原来损失的细节。需要转成 WAV 或其他格式时，可以再用音频编辑软件转换。</p>
+
+<h2 id="trouble">录出来没声音怎么办</h2>
+<ul>
+<li>确认录音过程中电脑确实在播放声音，而且播放器没有静音。</li>
+<li>打开「系统设置」的「隐私与安全性」，检查录音软件是否获得了录制系统音频或屏幕相关的权限。改完权限后退出软件再打开。</li>
+<li>如果用的是虚拟声卡，检查系统输出和录音软件的输入是不是都指向了同一个虚拟设备。</li>
+<li>完整录制前先录十秒钟试听。</li>
+</ul>
+<p>更详细的排查见<a href="https://lowpower.me/guides/mac-system-audio-only/">蓝鲸录音的系统音频指南</a>。录制课程、会议或别人说话之前，请注意内容的使用许可，并征得相关人员同意。</p>
+
+<h2 id="watch">Apple Watch 怎么录音并转成文字</h2>
+<h3>方法一：用手表自带的语音备忘录</h3>
+<ol>
+<li>在 Apple Watch 上打开「语音备忘录」，点录音按钮，录完再点停止。</li>
+<li>录音会同步到登录了同一个 Apple 账户的 iPhone、iPad 和 Mac。在 iPhone 的「语音备忘录」里找手表录下的内容。</li>
+<li>在 iPhone 或 Mac 上打开这段录音，看看有没有转写文本。系统自带的转写取决于设备、系统版本和语言；没有的话，可以把音频分享给其他转写工具。</li>
+</ol>
+<p>具体操作可参考 <a href="https://support.apple.com/guide/watch/apd441786282/watchos">Apple 的手表语音备忘录说明</a>。</p>
+
+<h3>方法二：用兔子桃桃，在 Mac 上离线转写</h3>
+<p><a href="https://apps.apple.com/cn/app/id6826778348">兔子桃桃</a>是我做的 Apple Watch 录音应用，在中国大陆 App Store 免费下载，没有订阅。需要 iPhone iOS 18 或更新版本、Apple Watch watchOS 11 或更新版本。</p>
+<ol>
+<li>在配对的 iPhone 上安装兔子桃桃，并确认 Apple Watch 上也装好了。</li>
+<li>抬腕在手表上录音。</li>
+<li>录音后，在配对的 iPhone 上回听，也可以导出 M4A 分享给别人。只回听和分享的话，不需要 Mac。</li>
+<li>如果要转成文字，安装免费的 <a href="https://lowpower.me/watch-recorder/download/">Mac 配套预览版</a>。Mac 通过 iCloud 接收录音，再在本机离线转写。</li>
+</ol>
+<p>Mac 配套预览版只支持 Apple 芯片，需要 macOS 14 或更新版本，Intel Mac 用不了。第一次转写要下载约 631 MB 的模型。转写后可以授权自己常用的 AI 工具读取选中的录音。</p>
+
+<h3>让转写更准确的几个小办法</h3>
+<ul>
+<li>说话时把手腕抬近一些，离风扇、马路远一点。衣服袖子盖住手表时，声音也会变闷。</li>
+<li>一段录音只记一个主题，比录很长一段更容易找。</li>
+<li>人名、数字和专业词转写后核对一遍，拿不准就回听原音。</li>
+</ul>
+<p>其他问题见<a href="https://lowpower.me/watch-recorder/support/">兔子桃桃使用帮助</a>。</p>
+
+<footer><p>作者：蓝天 BlueSky · <a href="https://lowpower.me/">lowpower.me</a> · <a href="https://github.com/359392475-blue-sky">GitHub</a></p></footer>
+</main>
+</body>
+</html>
