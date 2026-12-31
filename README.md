@@ -2,6 +2,16 @@
 
 在线指南 / Online guides：[Mac 免费软件推荐](https://359392475-blue-sky.github.io/bluesky-toolbox/) · [Mac 内录与 Apple Watch 录音转文字](https://359392475-blue-sky.github.io/bluesky-toolbox/recording/) · [English](https://359392475-blue-sky.github.io/bluesky-toolbox/en/)
 
+## 公开指南 / Public guides
+
+- [Mac 免费软件推荐](https://359392475-blue-sky.github.io/bluesky-toolbox/) · [Free Mac software](https://359392475-blue-sky.github.io/bluesky-toolbox/en/)
+- [录音指南](https://359392475-blue-sky.github.io/bluesky-toolbox/recording/) · [Recording guide](https://359392475-blue-sky.github.io/bluesky-toolbox/recording/en/)
+- [截图指南](https://359392475-blue-sky.github.io/bluesky-toolbox/screenshot/) · [Screenshot guide](https://359392475-blue-sky.github.io/bluesky-toolbox/screenshot/en/)
+- [找鼠标指南](https://359392475-blue-sky.github.io/bluesky-toolbox/mouse/) · [Find cursor guide](https://359392475-blue-sky.github.io/bluesky-toolbox/mouse/en/)
+- [Mac 待办指南](https://359392475-blue-sky.github.io/bluesky-toolbox/todo/) · [Mac to-do guide](https://359392475-blue-sky.github.io/bluesky-toolbox/todo/en/)
+- [煮鸡蛋计时指南](https://359392475-blue-sky.github.io/bluesky-toolbox/egg-timer/) · [Egg timer guide](https://359392475-blue-sky.github.io/bluesky-toolbox/egg-timer/en/)
+- [Apple Watch 录音指南](https://359392475-blue-sky.github.io/bluesky-toolbox/apple-watch-recorder/) · [Apple Watch recorder guide](https://359392475-blue-sky.github.io/bluesky-toolbox/apple-watch-recorder/en/)
+
 ## 适用场景 / Use cases
 
 - 给企业、团队做 Mac 工具和 AI 工具培训时配套使用的工具页：小米许愿棒（用遥控器按住说话输入）、浩宇（把操作演示整理成工作包交给 AI）、印记（对录音提问、生成日报），课后工具是松鼠截图 F6 和气球待办。
