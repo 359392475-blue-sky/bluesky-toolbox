@@ -11,6 +11,10 @@
 - [Mac 待办指南](https://359392475-blue-sky.github.io/bluesky-toolbox/todo/) · [Mac to-do guide](https://359392475-blue-sky.github.io/bluesky-toolbox/todo/en/)
 - [煮鸡蛋计时指南](https://359392475-blue-sky.github.io/bluesky-toolbox/egg-timer/) · [Egg timer guide](https://359392475-blue-sky.github.io/bluesky-toolbox/egg-timer/en/)
 - [Apple Watch 录音指南](https://359392475-blue-sky.github.io/bluesky-toolbox/apple-watch-recorder/) · [Apple Watch recorder guide](https://359392475-blue-sky.github.io/bluesky-toolbox/apple-watch-recorder/en/)
+- [聚会电视背景指南](https://359392475-blue-sky.github.io/bluesky-toolbox/party-tv/) · [Party TV ambience guide](https://359392475-blue-sky.github.io/bluesky-toolbox/party-tv/en/)
+- [Mac 打字统计指南](https://359392475-blue-sky.github.io/bluesky-toolbox/typing-stats/) · [Mac typing stats guide](https://359392475-blue-sky.github.io/bluesky-toolbox/typing-stats/en/)
+- [AI 长文总结指南](https://359392475-blue-sky.github.io/bluesky-toolbox/ai-summarizer/) · [AI summarizer guide](https://359392475-blue-sky.github.io/bluesky-toolbox/ai-summarizer/en/)
+- [个人 AI 知识库指南](https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/) · [AI knowledge base guide](https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/en/)
 
 ## 适用场景 / Use cases
 

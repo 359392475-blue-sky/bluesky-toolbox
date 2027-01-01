@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal AI knowledge base apps: comparing notes, wikis and source tracing | 蓝天 BlueSky</title>
+<meta name="description" content="Compare Obsidian, Notion, Logseq, Gemini Notebook and LLM Wiki for building a personal AI knowledge base, and see when an open-source LLM Wiki demo is useful.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/">
+<link rel="alternate" hreflang="en" href="https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/en/">
+<link rel="alternate" hreflang="x-default" href="https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/">
+<meta property="og:title" content="Personal AI knowledge base apps: comparing notes, wikis and source tracing">
+<meta property="og:description" content="Compare Obsidian, Notion, Logseq, Gemini Notebook and LLM Wiki for building a personal AI knowledge base, and see when an open-source LLM Wiki demo is useful.">
+<meta property="og:url" content="https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/en/">
+<style>
+:root{color-scheme:light dark;--bg:#fffdf8;--fg:#222;--muted:#5f5b53;--line:#ded8cc;--accent:#155e9b;--soft:#f3efe5}
+@media(prefers-color-scheme:dark){:root{--bg:#191816;--fg:#ece8df;--muted:#b8b1a4;--line:#443f37;--accent:#8ec5f5;--soft:#282621}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}a{color:var(--accent)}h1{font-size:2rem;line-height:1.35;margin:.4em 0}h2{margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:.25em;font-size:1.4rem}h3{margin-top:1.6em;font-size:1.15rem}
+.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.95rem}.meta{color:var(--muted);margin-top:0}.note{background:var(--soft);padding:10px 14px;border-radius:8px;font-size:.95rem}
+nav{display:flex;gap:8px 18px;flex-wrap:wrap;margin:20px 0}.table{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.94rem;line-height:1.55}th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}th{background:var(--soft)}li{margin:.45em 0}footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:.93rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Personal AI knowledge base apps: comparing notes, wikis and source tracing", "description": "Compare Obsidian, Notion, Logseq, Gemini Notebook and LLM Wiki for building a personal AI knowledge base, and see when an open-source LLM Wiki demo is useful.", "inLanguage": "en", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "mainEntityOfPage": "https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/en/", "author": {"@type": "Person", "name": "蓝天 BlueSky", "url": "https://lowpower.me/"}}<\/script>
+</head>
+<body>
+<main>
+<div class="top"><div><a href="../../en/">Free Mac software</a></div><a href="../">中文</a></div>
+<h1>Personal AI knowledge base apps: comparing notes, wikis and source tracing</h1>
+<p class="meta">BlueSky · 2027-01-01</p>
+<p class="note">This guide is written by independent developer BlueSky (蓝天), who also made LLM Wiki. Check each developer's official website for current features and pricing.</p>
+<p>As documents pile up, it becomes hard to remember where something is stored, or to tell which source an AI answer came from. When choosing a personal AI knowledge base, consider four things: whether data stays local or in the cloud, whether you need collaboration, whether answers can be traced to sources, and how much setup you are willing to do.</p>
+<h2>Compare personal knowledge base tools</h2>
+<div class="table"><table>
+<thead><tr><th>Tool</th><th>What it offers</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td><a href="https://obsidian.md/">Obsidian</a></td><td>Stores notes as local Markdown files, with links between notes and plugins for extra features.</td><td>Writing your own notes and keeping them locally</td></tr>
+<tr><td><a href="https://www.notion.com/">Notion</a></td><td>Cloud workspace combining documents, databases and team collaboration.</td><td>Individuals or teams maintaining shared knowledge</td></tr>
+<tr><td><a href="https://logseq.com/">Logseq</a></td><td>Open-source, privacy-focused knowledge management tool suited to journals and outlines.</td><td>People who prefer open-source software and outlining</td></tr>
+<tr><td><a href="https://notebooklm.google/">Gemini Notebook (formerly NotebookLM)</a></td><td>Add documents and other sources, then ask questions and organize information based on them.</td><td>Researching a set of sources without installing anything</td></tr>
+<tr><td><a href="https://llm.lowpower.me/">LLM Wiki</a></td><td>Public read-only demo and MIT-licensed code showing knowledge search, source tracing and a 3D relationship graph. Using your own data requires local setup.</td><td>Developers who want a reference for building an LLM-maintained knowledge base</td></tr>
+</tbody></table></div>
+<h2>What is an LLM wiki?</h2>
+<p>In his <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">LLM Wiki</a> note, Andrej Karpathy describes having a language model gradually organize raw sources into an interlinked wiki, instead of retrieving raw documents from scratch for every question. Whatever tool you use, keeping the original sources lets you verify the organized content.</p>
+<h2>BlueSky's LLM Wiki</h2>
+<p>The online <a href="https://llm.lowpower.me/">LLM Wiki</a> is a <b>public, read-only demo</b> with a primarily Chinese interface. All of its content belongs to a fictional organization, 星港工作室 (Star Harbor Studio). You cannot upload your own notes to the demo site. It includes:</p>
+<ul>
+<li>An index of knowledge entries.</li>
+<li>Knowledge search.</li>
+<li>A 3D relationship graph showing connections between entries, alongside tracing of facts to their sources.</li>
+</ul>
+<p>The <a href="https://github.com/359392475-blue-sky/llm-wiki-public">public source code</a> is MIT licensed and supports local browsing, search, relationship graphs, ingestion, proposal review and rule maintenance. Local use requires Node.js 20 or later. Ingesting your own material with a model requires your own DeepSeek API key, and you pay the corresponding model costs. Browsing, searching and viewing the graph do not require a model key.</p>
+<p>This is an experimental open-source project, not a ready-made cloud note service. The role switcher in the demo is not authentication, so don't deploy it as a public service without modification.</p>
+<h2>Getting started with your own knowledge base</h2>
+<ol>
+<li>Start with a narrow topic and a dozen or so documents.</li>
+<li>Keep original files and link organized notes back to them.</li>
+<li>Regularly check for outdated, duplicated or contradictory content.</li>
+<li>For private material, check where the tool stores data and whether it sends data to a model provider.</li>
+</ol>
+<h2>FAQ</h2>
+<h3>Can I create my personal knowledge base on the LLM Wiki website?</h3>
+<p>Not on the online demo. You can run the public source locally. If you just want to start taking notes now, Obsidian, Notion or Logseq is a better choice.</p>
+<nav class="guides" aria-label="All guides"><a href="../../en/">Free Mac software</a> <a href="../../recording/en/">Recording guide</a> <a href="../../screenshot/en/">Screenshot guide</a> <a href="../../mouse/en/">Find cursor guide</a> <a href="../../todo/en/">Mac to-do guide</a> <a href="../../egg-timer/en/">Egg timer guide</a> <a href="../../apple-watch-recorder/en/">Apple Watch recorder guide</a> <a href="../../party-tv/en/">Party TV ambience guide</a> <a href="../../typing-stats/en/">Mac typing stats guide</a> <a href="../../ai-summarizer/en/">AI summarizer guide</a> <a href="./" aria-current="page">AI knowledge base guide</a></nav>
+<footer>BlueSky · Independent developer · <a href="https://lowpower.me/">lowpower.me</a> · Updated 2027-01-01</footer>
+</main>
+</body>
+</html>
